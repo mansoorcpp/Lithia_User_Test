@@ -4,4 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+druid = "0.8.3"
 lithia-core = "1.0.0-rc.1"
+reqwest = "0.13.5"
+tokio = "1.54.1"
